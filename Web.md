@@ -27,6 +27,12 @@ Grails GORM
 
 static namespace = 'app'
 
+## Filters
+
+HandlerInterceptorAdapter
+
+AbstractMvcFilter
+
 
 ## Static resources
 
