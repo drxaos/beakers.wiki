@@ -33,11 +33,11 @@ To customize template you need to modify some config files:
 ## Wiki
 
 * [Components](Components)
-* [Configuration](docs/Configuration.md)
-* [Modules](docs/Modules.md)
-* [Web](docs/Web.md)
-* [Database](docs/Database.md)
-* [Testing](docs/Testing.md)
+* [Configuration](Configuration)
+* [Modules](Modules)
+* [Web](Web)
+* [Database](Database)
+* [Testing](Testing)
 
 ## Running application
 
