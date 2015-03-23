@@ -32,7 +32,7 @@ To customize template you need to modify some config files:
 
 ## Wiki
 
-* [Components](docs/Components.md)
+* [Components](Components)
 * [Configuration](docs/Configuration.md)
 * [Modules](docs/Modules.md)
 * [Web](docs/Web.md)
