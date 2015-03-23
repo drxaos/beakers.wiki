@@ -16,9 +16,7 @@ base configurations
 
 ## Mail
 
-mail gsp rendering
-
-sending to smtp
+[Mail Core Module](Mail)
 
 
 ## Jobs
